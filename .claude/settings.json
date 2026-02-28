@@ -1,0 +1,26 @@
+{
+  "permissions": {
+    "allow": [
+      "Agent(*)",
+      "Bash(*)",
+      "Read(*)",
+      "Write(*)",
+      "Edit(*)",
+      "Glob(*)",
+      "Grep(*)",
+      "WebFetch(*)",
+      "WebSearch(*)",
+      "TodoWrite(*)"
+    ],
+    "deny": []
+  },
+  "agents": {
+    "enabled": true,
+    "maxConcurrentAgents": 5,
+    "subagentTypes": [
+      "general-purpose",
+      "Explore",
+      "Plan"
+    ]
+  }
+}
